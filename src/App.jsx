@@ -1,18 +1,15 @@
 // App.jsx
 import React from "react";
-import TaskList from "./components/TaskList";
+import Profile from "./components/Profile";
 
 const App = () => {
-  const tasks = [
-    "Learn React Basics",
-    "Build a To-Do App",
-    "Read a React Tutorial",
-    "Practice JSX and Props",
-  ];
-
   return (
     <div>
-      <TaskList tasks={tasks} />
+      {/* Using custom props */}
+      <Profile name="Alice Smith" age={28} city="London" />
+      
+      {/* Using default props */}
+      <Profile />
     </div>
   );
 };
